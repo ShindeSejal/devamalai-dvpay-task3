@@ -1,0 +1,23 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0104  Rani Karuppan
+Centre : C02
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal          420.66     69.95      2.18          12349.21
+Seedling          0.00         -         -              0.00
+Below-standard kg (included above): 0.00
+Shifts supplied: 18 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                          12349.21
+Regular supplier bonus                                210.33
+GROSS                                               12559.54
+Less: share capital                                   150.00
+Less: inputs on credit                               2430.00
+NET                                                  9979.54
+Rounding                                                0.46
+AMOUNT PAID                                          9980.00
+Payment: Bank transfer to account ending 9916
+------------------------------------------------------------
+Carried forward to next cycle                           0.00

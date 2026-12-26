@@ -1,0 +1,23 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0883  Jayanthi Murugesan
+Centre : C01
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal            0.00         -         -              0.00
+Seedling         46.59     61.29      1.20           1138.84
+Below-standard kg (included above): 0.00
+Shifts supplied: 4 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                           1138.84
+Regular supplier bonus                                  0.00
+GROSS                                                1138.84
+Less: loan L0213                                      400.00
+NET                                                   738.84
+Rounding                                                0.16
+AMOUNT PAID                                           739.00
+Payment: Bank transfer to account ending 7437
+------------------------------------------------------------
+Carried forward to next cycle                           0.00
+Loan L0213 balance after this cycle                  6150.00

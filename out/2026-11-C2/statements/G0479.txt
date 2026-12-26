@@ -1,0 +1,24 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0479  Anandhi Natarajan
+Centre : C03
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal          338.86     69.31      1.91           9926.90
+Seedling        267.24     62.34      1.69           6608.98
+Below-standard kg (included above): 0.00
+Shifts supplied: 18 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                          16535.88
+Regular supplier bonus                                303.05
+GROSS                                               16838.93
+Less: loan L0210                                     1050.00
+Less: inputs on credit                               3185.00
+NET                                                 12603.93
+Rounding                                                0.07
+AMOUNT PAID                                         12604.00
+Payment: Bank transfer to account ending 9595
+------------------------------------------------------------
+Carried forward to next cycle                           0.00
+Loan L0210 balance after this cycle                  2350.00

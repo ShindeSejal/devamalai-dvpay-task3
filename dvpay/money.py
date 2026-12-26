@@ -1,7 +1,7 @@
 """Money helpers. Every amount in dvpay is a decimal.Decimal."""
 from __future__ import annotations
 
-from decimal import Decimal, ROUND_HALF_UP  # noqa: F401
+from decimal import Decimal, ROUND_HALF_UP
 
 PAISE = Decimal("0.01")
 RUPEE = Decimal("1")
@@ -10,18 +10,17 @@ ZERO = Decimal("0.00")
 
 def to_money(text: str) -> Decimal:
     """'1450' -> Decimal('1450.00'); '  95.5 ' -> Decimal('95.50')."""
-    return Decimal(text.strip()).quantize(PAISE)
+    return round_paise(Decimal(text.strip()))
 
 
 def round_paise(value: Decimal) -> Decimal:
     """Round to 2 decimal places, half up (PAYMENT-RULES.md section 1)."""
-    return Decimal(str(round(float(value), 2))).quantize(PAISE)
+    return value.quantize(PAISE, rounding=ROUND_HALF_UP)
 
 
 def round_rupee(value: Decimal) -> Decimal:
     """Round to a whole rupee, half up. Return it with 2 decimals, e.g. Decimal('13.00')."""
-    # TODO
-    raise NotImplementedError("round_rupee")
+    return value.quantize(RUPEE, rounding=ROUND_HALF_UP).quantize(PAISE)
 
 
 def fmt(value: Decimal) -> str:

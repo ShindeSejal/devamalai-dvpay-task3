@@ -1,7 +1,7 @@
 """Payment cycles: C1 = days 1-10, C2 = days 11-20, C3 = day 21 to month end."""
 from __future__ import annotations
 
-import math  # noqa: F401
+from calendar import monthrange
 import re
 from dataclasses import dataclass
 from datetime import date, timedelta
@@ -34,7 +34,7 @@ class Cycle:
 
 def parse_cycle_id(cycle_id: str) -> Cycle:
     """'2026-11-C2' -> Cycle('2026-11-C2', date(2026, 11, 11), date(2026, 11, 20))."""
-    m = _CYCLE_ID.match(cycle_id)
+    m = _CYCLE_ID.fullmatch(cycle_id)
     if not m:
         raise ValueError(f"not a cycle id: {cycle_id!r} (expected e.g. 2026-11-C2)")
     year, month, n = int(m.group(1)), int(m.group(2)), int(m.group(3))
@@ -43,11 +43,10 @@ def parse_cycle_id(cycle_id: str) -> Cycle:
     elif n == 2:
         start, end = date(year, month, 11), date(year, month, 20)
     else:
-        start, end = date(year, month, 21), date(year, month, 30)
+        start, end = date(year, month, 21), date(year, month, monthrange(year, month)[1])
     return Cycle(cycle_id, start, end)
 
 
 def bonus_threshold(cycle_shifts: int) -> int:
     """80% of the cycle's shifts, rounded UP to a whole number (PAYMENT-RULES.md section 4)."""
-    # TODO
-    raise NotImplementedError("bonus_threshold")
+    return (4 * cycle_shifts + 4) // 5

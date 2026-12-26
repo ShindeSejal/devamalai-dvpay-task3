@@ -1,0 +1,21 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0745  Revathi Sivakumar
+Centre : C01
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal          314.08     71.25      2.03           9427.63
+Seedling          0.00         -         -              0.00
+Below-standard kg (included above): 0.00
+Shifts supplied: 16 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                           9427.63
+Regular supplier bonus                                157.04
+GROSS                                                9584.67
+NET                                                  9584.67
+Rounding                                                0.33
+AMOUNT PAID                                          9585.00
+Payment: Bank transfer to account ending 7192
+------------------------------------------------------------
+Carried forward to next cycle                           0.00

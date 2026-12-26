@@ -1,0 +1,21 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0239  Ganesan Ponnusamy
+Centre : C02
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal          383.95     69.48      2.16          11180.26
+Seedling          0.00         -         -              0.00
+Below-standard kg (included above): 0.00
+Shifts supplied: 19 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                          11180.26
+Regular supplier bonus                                191.98
+GROSS                                               11372.24
+NET                                                 11372.24
+Rounding                                               -0.24
+AMOUNT PAID                                         11372.00
+Payment: Bank transfer to account ending 2764
+------------------------------------------------------------
+Carried forward to next cycle                           0.00

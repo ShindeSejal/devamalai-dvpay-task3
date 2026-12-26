@@ -1,0 +1,23 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0820  Rajendran Ramasamy
+Centre : C02
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal            0.00         -         -              0.00
+Seedling        267.28     61.77      1.84           6490.22
+Below-standard kg (included above): 0.00
+Shifts supplied: 20 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                           6490.22
+Regular supplier bonus                                133.64
+GROSS                                                6623.86
+Less: share capital                                   129.80
+Less: inputs on credit                               4350.00
+NET                                                  2144.06
+Rounding                                               -0.06
+AMOUNT PAID                                          2144.00
+Payment: Bank transfer to account ending 7514
+------------------------------------------------------------
+Carried forward to next cycle                           0.00

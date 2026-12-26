@@ -1,0 +1,459 @@
+test_bonus_at_exactly_the_threshold (test_bill.ComputeBillTests.test_bonus_at_exactly_the_threshold) ... ERROR
+test_clonal_and_seedling_in_one_round_count_once (test_bill.ComputeBillTests.test_clonal_and_seedling_in_one_round_count_once) ... ERROR
+test_rows_outside_the_cycle_are_ignored (test_bill.ComputeBillTests.test_rows_outside_the_cycle_are_ignored) ... ERROR
+test_share_capital_365_day_boundary (test_bill.ComputeBillTests.test_share_capital_365_day_boundary) ... ERROR
+test_share_capital_is_capped (test_bill.ComputeBillTests.test_share_capital_is_capped) ... ERROR
+test_share_capital_two_percent (test_bill.ComputeBillTests.test_share_capital_two_percent) ... ERROR
+test_short_gross_loans_and_carry_forward (test_bill.ComputeBillTests.test_short_gross_loans_and_carry_forward) ... ERROR
+test_simple_bill_without_bonus (test_bill.ComputeBillTests.test_simple_bill_without_bonus) ... ERROR
+test_enough_gross (test_bill.RecoverTests.test_enough_gross) ... ERROR
+test_short_gross_follows_the_order (test_bill.RecoverTests.test_short_gross_follows_the_order) ... ERROR
+test_new_grower_with_bad_ifsc_and_below_standard_leaf (test_golden.GoldenStatementTests.test_new_grower_with_bad_ifsc_and_below_standard_leaf) ... ERROR
+test_regular_supplier_paid_by_bank (test_golden.GoldenStatementTests.test_regular_supplier_paid_by_bank) ... ERROR
+test_short_gross_with_carry_forward (test_golden.GoldenStatementTests.test_short_gross_with_carry_forward) ... ERROR
+test_collection_values_are_decimals (test_loaders_and_rates.LoaderTests.test_collection_values_are_decimals) ... FAIL
+test_growers (test_loaders_and_rates.LoaderTests.test_growers) ... ok
+test_above_the_chart_uses_the_top_row (test_loaders_and_rates.RateTests.test_above_the_chart_uses_the_top_row) ... ERROR
+test_below_standard_flc (test_loaders_and_rates.RateTests.test_below_standard_flc) ... ERROR
+test_exact_cells (test_loaders_and_rates.RateTests.test_exact_cells) ... ERROR
+test_flc_rounds_down_and_moisture_rounds_up (test_loaders_and_rates.RateTests.test_flc_rounds_down_and_moisture_rounds_up) ... ERROR
+test_wet_leaf_is_below_standard (test_loaders_and_rates.RateTests.test_wet_leaf_is_below_standard) ... ERROR
+test_bad_cycle_id (test_money_and_cycle.CycleTests.test_bad_cycle_id) ... ok
+test_bonus_threshold_rounds_up (test_money_and_cycle.CycleTests.test_bonus_threshold_rounds_up) ... ERROR
+test_c1_and_c2 (test_money_and_cycle.CycleTests.test_c1_and_c2) ... ok
+test_c3_in_a_30_day_month (test_money_and_cycle.CycleTests.test_c3_in_a_30_day_month) ... ok
+test_c3_in_a_31_day_month (test_money_and_cycle.CycleTests.test_c3_in_a_31_day_month) ... FAIL
+test_c3_in_february (test_money_and_cycle.CycleTests.test_c3_in_february) ... ERROR
+test_default_pay_date (test_money_and_cycle.CycleTests.test_default_pay_date) ... ok
+test_round_paise_classic_float_trap (test_money_and_cycle.MoneyTests.test_round_paise_classic_float_trap) ... FAIL
+test_round_paise_half_up (test_money_and_cycle.MoneyTests.test_round_paise_half_up) ... FAIL
+test_round_paise_of_a_pour (test_money_and_cycle.MoneyTests.test_round_paise_of_a_pour) ... ok
+test_round_rupee (test_money_and_cycle.MoneyTests.test_round_rupee) ... ERROR
+test_to_money (test_money_and_cycle.MoneyTests.test_to_money) ... ok
+test_to_paise (test_money_and_cycle.MoneyTests.test_to_paise) ... ok
+test_layout (test_payments_and_bankfile.BankFileTests.test_layout) ... ERROR
+test_name_with_no_latin_letters (test_payments_and_bankfile.BankNameTests.test_name_with_no_latin_letters) ... ERROR
+test_punctuation_becomes_spaces (test_payments_and_bankfile.BankNameTests.test_punctuation_becomes_spaces) ... ERROR
+test_spaces_collapse_and_long_names_are_cut (test_payments_and_bankfile.BankNameTests.test_spaces_collapse_and_long_names_are_cut) ... ERROR
+test_both_details_invalid (test_payments_and_bankfile.RouteTests.test_both_details_invalid) ... ERROR
+test_cash_grower (test_payments_and_bankfile.RouteTests.test_cash_grower) ... ERROR
+test_invalid_ifsc_falls_back_to_cash (test_payments_and_bankfile.RouteTests.test_invalid_ifsc_falls_back_to_cash) ... ERROR
+test_nothing_to_pay (test_payments_and_bankfile.RouteTests.test_nothing_to_pay) ... ERROR
+test_valid_bank_details_after_cleaning (test_payments_and_bankfile.RouteTests.test_valid_bank_details_after_cleaning) ... ERROR
+
+======================================================================
+ERROR: test_bonus_at_exactly_the_threshold (test_bill.ComputeBillTests.test_bonus_at_exactly_the_threshold)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 51, in test_bonus_at_exactly_the_threshold
+    self.assertEqual(self.bill(grower(), bags).bonus, D("40.00"))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 34, in bill
+    return compute_bill(g, C2, list(bags), list(loans), list(sales), D(cf), self.charts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_clonal_and_seedling_in_one_round_count_once (test_bill.ComputeBillTests.test_clonal_and_seedling_in_one_round_count_once)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 56, in test_clonal_and_seedling_in_one_round_count_once
+    self.assertEqual(self.bill(grower(), bags).shifts_supplied, 10)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 34, in bill
+    return compute_bill(g, C2, list(bags), list(loans), list(sales), D(cf), self.charts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_rows_outside_the_cycle_are_ignored (test_bill.ComputeBillTests.test_rows_outside_the_cycle_are_ignored)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 45, in test_rows_outside_the_cycle_are_ignored
+    b = self.bill(grower(), bags, sales=[sale(15, "1450.00"), sale(22, "1450.00")])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 34, in bill
+    return compute_bill(g, C2, list(bags), list(loans), list(sales), D(cf), self.charts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_share_capital_365_day_boundary (test_bill.ComputeBillTests.test_share_capital_365_day_boundary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 70, in test_share_capital_365_day_boundary
+    self.assertEqual(self.bill(grower(joined=date(2025, 11, 20)), bags).deductions, [])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 34, in bill
+    return compute_bill(g, C2, list(bags), list(loans), list(sales), D(cf), self.charts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_share_capital_is_capped (test_bill.ComputeBillTests.test_share_capital_is_capped)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 64, in test_share_capital_is_capped
+    b = self.bill(grower(joined=date(2026, 6, 1)), bags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 34, in bill
+    return compute_bill(g, C2, list(bags), list(loans), list(sales), D(cf), self.charts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_share_capital_two_percent (test_bill.ComputeBillTests.test_share_capital_two_percent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 59, in test_share_capital_two_percent
+    b = self.bill(grower(joined=date(2026, 6, 1)), [bag(d) for d in range(11, 21)])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 34, in bill
+    return compute_bill(g, C2, list(bags), list(loans), list(sales), D(cf), self.charts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_short_gross_loans_and_carry_forward (test_bill.ComputeBillTests.test_short_gross_loans_and_carry_forward)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 74, in test_short_gross_loans_and_carry_forward
+    b = self.bill(
+        ^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 34, in bill
+    return compute_bill(g, C2, list(bags), list(loans), list(sales), D(cf), self.charts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_simple_bill_without_bonus (test_bill.ComputeBillTests.test_simple_bill_without_bonus)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 37, in test_simple_bill_without_bonus
+    b = self.bill(grower(), [bag(d) for d in range(11, 21)])      # 10 morning bags of 10 kg at 29.50
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 34, in bill
+    return compute_bill(g, C2, list(bags), list(loans), list(sales), D(cf), self.charts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_enough_gross (test_bill.RecoverTests.test_enough_gross)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 16, in test_enough_gross
+    lines = recover(D("1000.00"), [DeductionLine("loan", "L1", D("500.00")), DeductionLine("inputs", "", D("95.00"))])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 63, in recover
+    raise NotImplementedError("recover")
+NotImplementedError: recover
+
+======================================================================
+ERROR: test_short_gross_follows_the_order (test_bill.RecoverTests.test_short_gross_follows_the_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_bill.py", line 20, in test_short_gross_follows_the_order
+    lines = recover(D("340.20"), [
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 63, in recover
+    raise NotImplementedError("recover")
+NotImplementedError: recover
+
+======================================================================
+ERROR: test_new_grower_with_bad_ifsc_and_below_standard_leaf (test_golden.GoldenStatementTests.test_new_grower_with_bad_ifsc_and_below_standard_leaf)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_golden.py", line 52, in test_new_grower_with_bad_ifsc_and_below_standard_leaf
+    self.check("G0526")
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_golden.py", line 46, in check
+    self.assertEqual(self.statement_for(code), expected)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_golden.py", line 32, in statement_for
+    bill = compute_bill(
+           ^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_regular_supplier_paid_by_bank (test_golden.GoldenStatementTests.test_regular_supplier_paid_by_bank)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_golden.py", line 49, in test_regular_supplier_paid_by_bank
+    self.check("G0050")
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_golden.py", line 46, in check
+    self.assertEqual(self.statement_for(code), expected)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_golden.py", line 32, in statement_for
+    bill = compute_bill(
+           ^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_short_gross_with_carry_forward (test_golden.GoldenStatementTests.test_short_gross_with_carry_forward)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_golden.py", line 55, in test_short_gross_with_carry_forward
+    self.check("G0730")
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_golden.py", line 46, in check
+    self.assertEqual(self.statement_for(code), expected)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_golden.py", line 32, in statement_for
+    bill = compute_bill(
+           ^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/bill.py", line 86, in compute_bill
+    raise NotImplementedError("compute_bill")
+NotImplementedError: compute_bill
+
+======================================================================
+ERROR: test_above_the_chart_uses_the_top_row (test_loaders_and_rates.RateTests.test_above_the_chart_uses_the_top_row)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_loaders_and_rates.py", line 52, in test_above_the_chart_uses_the_top_row
+    self.assertEqual(self.charts["clonal"].rate_for(D("88.5"), D("0.0")), (D("38.50"), False))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/rates.py", line 35, in rate_for
+    raise NotImplementedError("rate_for")
+NotImplementedError: rate_for
+
+======================================================================
+ERROR: test_below_standard_flc (test_loaders_and_rates.RateTests.test_below_standard_flc)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_loaders_and_rates.py", line 43, in test_below_standard_flc
+    self.assertEqual(self.charts["clonal"].rate_for(D("49.9"), D("1.0")), (D("12.00"), True))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/rates.py", line 35, in rate_for
+    raise NotImplementedError("rate_for")
+NotImplementedError: rate_for
+
+======================================================================
+ERROR: test_exact_cells (test_loaders_and_rates.RateTests.test_exact_cells)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_loaders_and_rates.py", line 30, in test_exact_cells
+    self.assertEqual(self.charts["clonal"].rate_for(D("70.0"), D("2.5")), (D("29.50"), False))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/rates.py", line 35, in rate_for
+    raise NotImplementedError("rate_for")
+NotImplementedError: rate_for
+
+======================================================================
+ERROR: test_flc_rounds_down_and_moisture_rounds_up (test_loaders_and_rates.RateTests.test_flc_rounds_down_and_moisture_rounds_up)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_loaders_and_rates.py", line 38, in test_flc_rounds_down_and_moisture_rounds_up
+    self.assertEqual(self.charts["clonal"].rate_for(D("70.4"), D("2.2")), (D("29.50"), False))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/rates.py", line 35, in rate_for
+    raise NotImplementedError("rate_for")
+NotImplementedError: rate_for
+
+======================================================================
+ERROR: test_wet_leaf_is_below_standard (test_loaders_and_rates.RateTests.test_wet_leaf_is_below_standard)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_loaders_and_rates.py", line 47, in test_wet_leaf_is_below_standard
+    self.assertEqual(self.charts["clonal"].rate_for(D("70.0"), D("6.0")), (D("27.40"), False))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/rates.py", line 35, in rate_for
+    raise NotImplementedError("rate_for")
+NotImplementedError: rate_for
+
+======================================================================
+ERROR: test_bonus_threshold_rounds_up (test_money_and_cycle.CycleTests.test_bonus_threshold_rounds_up)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_money_and_cycle.py", line 60, in test_bonus_threshold_rounds_up
+    self.assertEqual([bonus_threshold(n) for n in (20, 22, 16, 18)], [16, 18, 13, 15])
+                      ^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/cycle.py", line 53, in bonus_threshold
+    raise NotImplementedError("bonus_threshold")
+NotImplementedError: bonus_threshold
+
+======================================================================
+ERROR: test_c3_in_february (test_money_and_cycle.CycleTests.test_c3_in_february)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_money_and_cycle.py", line 49, in test_c3_in_february
+    c = parse_cycle_id("2027-02-C3")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/cycle.py", line 46, in parse_cycle_id
+    start, end = date(year, month, 21), date(year, month, 30)
+                                        ^^^^^^^^^^^^^^^^^^^^^
+ValueError: day is out of range for month
+
+======================================================================
+ERROR: test_round_rupee (test_money_and_cycle.MoneyTests.test_round_rupee)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_money_and_cycle.py", line 25, in test_round_rupee
+    self.assertEqual(round_rupee(D("12.50")), D("13.00"))
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/money.py", line 24, in round_rupee
+    raise NotImplementedError("round_rupee")
+NotImplementedError: round_rupee
+
+======================================================================
+ERROR: test_layout (test_payments_and_bankfile.BankFileTests.test_layout)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_payments_and_bankfile.py", line 70, in test_layout
+    route_payment(b, growers[b.grower_code])
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/payments.py", line 30, in route_payment
+    raise NotImplementedError("route_payment")
+NotImplementedError: route_payment
+
+======================================================================
+ERROR: test_name_with_no_latin_letters (test_payments_and_bankfile.BankNameTests.test_name_with_no_latin_letters)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_payments_and_bankfile.py", line 31, in test_name_with_no_latin_letters
+    self.assertEqual(bank_name("செல்வி முருகன்", "G0588"), "MEMBER G0588".ljust(30))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/payments.py", line 36, in bank_name
+    raise NotImplementedError("bank_name")
+NotImplementedError: bank_name
+
+======================================================================
+ERROR: test_punctuation_becomes_spaces (test_payments_and_bankfile.BankNameTests.test_punctuation_becomes_spaces)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_payments_and_bankfile.py", line 23, in test_punctuation_becomes_spaces
+    self.assertEqual(bank_name("Jacinta D'Souza", "G0001"), "JACINTA D SOUZA".ljust(30))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/payments.py", line 36, in bank_name
+    raise NotImplementedError("bank_name")
+NotImplementedError: bank_name
+
+======================================================================
+ERROR: test_spaces_collapse_and_long_names_are_cut (test_payments_and_bankfile.BankNameTests.test_spaces_collapse_and_long_names_are_cut)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_payments_and_bankfile.py", line 27, in test_spaces_collapse_and_long_names_are_cut
+    self.assertEqual(bank_name("Revathi  Murugesan", "G0001"), "REVATHI MURUGESAN".ljust(30))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/payments.py", line 36, in bank_name
+    raise NotImplementedError("bank_name")
+NotImplementedError: bank_name
+
+======================================================================
+ERROR: test_both_details_invalid (test_payments_and_bankfile.RouteTests.test_both_details_invalid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_payments_and_bankfile.py", line 47, in test_both_details_invalid
+    self.assertEqual(route_payment(b, grower(account="4471902", ifsc="NIRJ000101")),
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/payments.py", line 30, in route_payment
+    raise NotImplementedError("route_payment")
+NotImplementedError: route_payment
+
+======================================================================
+ERROR: test_cash_grower (test_payments_and_bankfile.RouteTests.test_cash_grower)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_payments_and_bankfile.py", line 52, in test_cash_grower
+    self.assertIsNone(route_payment(b, grower(mode="cash", account="", ifsc="")))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/payments.py", line 30, in route_payment
+    raise NotImplementedError("route_payment")
+NotImplementedError: route_payment
+
+======================================================================
+ERROR: test_invalid_ifsc_falls_back_to_cash (test_payments_and_bankfile.RouteTests.test_invalid_ifsc_falls_back_to_cash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_payments_and_bankfile.py", line 42, in test_invalid_ifsc_falls_back_to_cash
+    self.assertEqual(route_payment(b, grower(ifsc="NIRJO000117")), ("invalid_bank_details", "ifsc"))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/payments.py", line 30, in route_payment
+    raise NotImplementedError("route_payment")
+NotImplementedError: route_payment
+
+======================================================================
+ERROR: test_nothing_to_pay (test_payments_and_bankfile.RouteTests.test_nothing_to_pay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_payments_and_bankfile.py", line 57, in test_nothing_to_pay
+    self.assertEqual(route_payment(b, grower()), ("nothing_to_pay", ""))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/payments.py", line 30, in route_payment
+    raise NotImplementedError("route_payment")
+NotImplementedError: route_payment
+
+======================================================================
+ERROR: test_valid_bank_details_after_cleaning (test_payments_and_bankfile.RouteTests.test_valid_bank_details_after_cleaning)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_payments_and_bankfile.py", line 37, in test_valid_bank_details_after_cleaning
+    self.assertIsNone(route_payment(b, grower(account="3011-7745 2291", ifsc=" nirj0000102 ")))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/dvpay/payments.py", line 30, in route_payment
+    raise NotImplementedError("route_payment")
+NotImplementedError: route_payment
+
+======================================================================
+FAIL: test_collection_values_are_decimals (test_loaders_and_rates.LoaderTests.test_collection_values_are_decimals)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_loaders_and_rates.py", line 19, in test_collection_values_are_decimals
+    self.assertIsInstance(r.kg, D)
+AssertionError: 12.46 is not an instance of <class 'decimal.Decimal'>
+
+======================================================================
+FAIL: test_c3_in_a_31_day_month (test_money_and_cycle.CycleTests.test_c3_in_a_31_day_month)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_money_and_cycle.py", line 46, in test_c3_in_a_31_day_month
+    self.assertEqual((c.end, c.shifts), (date(2026, 12, 31), 22))
+AssertionError: Tuples differ: (datetime.date(2026, 12, 30), 20) != (datetime.date(2026, 12, 31), 22)
+
+First differing element 0:
+datetime.date(2026, 12, 30)
+datetime.date(2026, 12, 31)
+
+- (datetime.date(2026, 12, 30), 20)
+?                           ^    ^
+
++ (datetime.date(2026, 12, 31), 22)
+?                           ^    ^
+
+
+======================================================================
+FAIL: test_round_paise_classic_float_trap (test_money_and_cycle.MoneyTests.test_round_paise_classic_float_trap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_money_and_cycle.py", line 18, in test_round_paise_classic_float_trap
+    self.assertEqual(round_paise(D("2.675")), D("2.68"))
+AssertionError: Decimal('2.67') != Decimal('2.68')
+
+======================================================================
+FAIL: test_round_paise_half_up (test_money_and_cycle.MoneyTests.test_round_paise_half_up)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4793ef3be4c8/dvpay-task3/tests/test_money_and_cycle.py", line 14, in test_round_paise_half_up
+    self.assertEqual(round_paise(D("1.005")), D("1.01"))
+AssertionError: Decimal('1.00') != Decimal('1.01')
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.063s
+
+FAILED (failures=4, errors=30)

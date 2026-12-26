@@ -1,0 +1,58 @@
+3 grower(s) changed.
+G0050: paid 9924.00 -> 9246.00 (-678.00)
+  Clonal [amount delta -666.46]
+    old: Clonal          391.64     70.64      2.13          11678.29
+    new: Clonal          367.58     70.88      2.14          11011.83
+  Shifts supplied
+    old: Shifts supplied: 20 of 20 (bonus needs 16)
+    new: Shifts supplied: 19 of 20 (bonus needs 16)
+  Leaf value [amount delta -666.46]
+    old: Leaf value                                          11678.29
+    new: Leaf value                                          11011.83
+  Regular supplier bonus [amount delta -12.03]
+    old: Regular supplier bonus                                195.82
+    new: Regular supplier bonus                                183.79
+  GROSS [amount delta -678.49]
+    old: GROSS                                               11874.11
+    new: GROSS                                               11195.62
+  NET [amount delta -678.49]
+    old: NET                                                  9924.11
+    new: NET                                                  9245.62
+  Rounding [amount delta +0.49]
+    old: Rounding                                               -0.11
+    new: Rounding                                                0.38
+  AMOUNT PAID [amount delta -678.00]
+    old: AMOUNT PAID                                          9924.00
+    new: AMOUNT PAID                                          9246.00
+G0613: paid 3784.00 -> 3884.00 (+100.00)
+  Less: loan L0201 [amount delta -100.00]
+    old: Less: loan L0201                                     1450.00
+    new: Less: loan L0201                                     1350.00
+  NET [amount delta +100.00]
+    old: NET                                                  3784.49
+    new: NET                                                  3884.49
+  AMOUNT PAID [amount delta +100.00]
+    old: AMOUNT PAID                                          3784.00
+    new: AMOUNT PAID                                          3884.00
+  Loan L0201 balance after this cycle [amount delta +100.00]
+    old: Loan L0201 balance after this cycle                 19000.00
+    new: Loan L0201 balance after this cycle                 19100.00
+G0732: paid 7606.00 -> 7615.00 (+9.00)
+  Clonal [amount delta +8.40]
+    old: Clonal          364.80     68.29      1.59          10323.85
+    new: Clonal          364.80     68.29      1.59          10332.25
+  Leaf value [amount delta +8.40]
+    old: Leaf value                                          10323.85
+    new: Leaf value                                          10332.25
+  GROSS [amount delta +8.40]
+    old: GROSS                                               10506.25
+    new: GROSS                                               10514.65
+  NET [amount delta +8.40]
+    old: NET                                                  7606.25
+    new: NET                                                  7614.65
+  Rounding [amount delta +0.60]
+    old: Rounding                                               -0.25
+    new: Rounding                                                0.35
+  AMOUNT PAID [amount delta +9.00]
+    old: AMOUNT PAID                                          7606.00
+    new: AMOUNT PAID                                          7615.00

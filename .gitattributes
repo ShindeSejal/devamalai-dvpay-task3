@@ -1,0 +1,2 @@
+# Bank uploads are byte-sensitive, including their CRLF terminators.
+out/**/bank_credit_*.txt -text

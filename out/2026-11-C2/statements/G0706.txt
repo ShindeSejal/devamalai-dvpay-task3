@@ -1,0 +1,21 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0706  Palani Sundaram
+Centre : C03
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal            0.00         -         -              0.00
+Seedling        269.45     59.08      2.17           6215.21
+Below-standard kg (included above): 0.00
+Shifts supplied: 20 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                           6215.21
+Regular supplier bonus                                134.73
+GROSS                                                6349.94
+NET                                                  6349.94
+Rounding                                                0.06
+AMOUNT PAID                                          6350.00
+Payment: Cash at centre C03
+------------------------------------------------------------
+Carried forward to next cycle                           0.00

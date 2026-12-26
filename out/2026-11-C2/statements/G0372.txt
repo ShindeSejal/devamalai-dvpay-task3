@@ -1,0 +1,23 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0372  Thangam Mohan
+Centre : C03
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal            0.00         -         -              0.00
+Seedling          0.00         -         -              0.00
+Below-standard kg (included above): 0.00
+Shifts supplied: 0 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                              0.00
+Regular supplier bonus                                  0.00
+GROSS                                                   0.00
+Less: opening carry-forward                             0.00  (due 640.00)
+Less: inputs on credit                                  0.00  (due 10150.00)
+NET                                                     0.00
+Rounding                                                0.00
+AMOUNT PAID                                             0.00
+Payment: Nothing to pay this cycle
+------------------------------------------------------------
+Carried forward to next cycle                       10790.00

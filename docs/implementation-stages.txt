@@ -1,0 +1,9 @@
+bugs: exit=1; Ran 42 tests in 0.062s FAILED (errors=29) 
+round_rupee: exit=1; Ran 42 tests in 0.051s FAILED (errors=28) 
+bonus_threshold: exit=1; Ran 42 tests in 0.044s FAILED (errors=27) 
+rate_for: exit=1; Ran 42 tests in 0.042s FAILED (errors=22) 
+recover: exit=1; Ran 42 tests in 0.043s FAILED (errors=20) 
+compute_bill: exit=1; Ran 42 tests in 0.045s FAILED (errors=12) 
+payments: exit=1; Ran 42 tests in 0.045s FAILED (errors=1) 
+bankfile: exit=0; Ran 42 tests in 0.038s OK 
+run_cycle: exit=0; Ran 42 tests in 0.048s OK 

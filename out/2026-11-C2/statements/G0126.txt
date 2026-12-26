@@ -1,0 +1,21 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0126  Jacinta D'Souza
+Centre : C02
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal          402.48     72.86      2.16          12448.89
+Seedling          0.00         -         -              0.00
+Below-standard kg (included above): 0.00
+Shifts supplied: 20 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                          12448.89
+Regular supplier bonus                                201.24
+GROSS                                               12650.13
+NET                                                 12650.13
+Rounding                                               -0.13
+AMOUNT PAID                                         12650.00
+Payment: Bank transfer to account ending 6185
+------------------------------------------------------------
+Carried forward to next cycle                           0.00

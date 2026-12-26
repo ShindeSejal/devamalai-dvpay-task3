@@ -1,0 +1,16 @@
+grower_code,reason,detail
+G0086,nothing_to_pay,
+G0106,invalid_bank_details,account_no
+G0225,below_standard_leaf,20.71
+G0256,below_standard_leaf,21.33
+G0261,below_standard_leaf,27.68
+G0360,below_standard_leaf,17.72
+G0367,below_standard_leaf,13.15
+G0372,nothing_to_pay,
+G0441,invalid_bank_details,account_no
+G0473,invalid_bank_details,ifsc
+G0526,below_standard_leaf,22.92
+G0526,invalid_bank_details,ifsc
+G0730,nothing_to_pay,
+G0732,below_standard_leaf,35.01
+G0838,nothing_to_pay,

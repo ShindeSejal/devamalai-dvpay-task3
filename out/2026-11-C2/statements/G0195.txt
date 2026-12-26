@@ -1,0 +1,24 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0195  Muthu Kandasamy
+Centre : C02
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal          408.15     71.80      1.99          12449.79
+Seedling        266.93     62.31      2.11           6511.92
+Below-standard kg (included above): 0.00
+Shifts supplied: 20 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                          18961.71
+Regular supplier bonus                                337.54
+GROSS                                               19299.25
+Less: loan L0219                                      600.00
+Less: inputs on credit                               1830.00
+NET                                                 16869.25
+Rounding                                               -0.25
+AMOUNT PAID                                         16869.00
+Payment: Bank transfer to account ending 4367
+------------------------------------------------------------
+Carried forward to next cycle                           0.00
+Loan L0219 balance after this cycle                  6000.00

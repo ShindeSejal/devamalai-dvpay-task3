@@ -1,0 +1,22 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0876  Chitra Raman
+Centre : C03
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal            0.00         -         -              0.00
+Seedling        251.55     62.15      1.64           6215.51
+Below-standard kg (included above): 0.00
+Shifts supplied: 19 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                           6215.51
+Regular supplier bonus                                125.78
+GROSS                                                6341.29
+Less: inputs on credit                               3920.00
+NET                                                  2421.29
+Rounding                                               -0.29
+AMOUNT PAID                                          2421.00
+Payment: Bank transfer to account ending 1149
+------------------------------------------------------------
+Carried forward to next cycle                           0.00

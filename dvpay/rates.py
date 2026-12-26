@@ -3,7 +3,7 @@ cells are rupees per kg of green leaf."""
 from __future__ import annotations
 
 import csv
-from decimal import ROUND_CEILING, ROUND_FLOOR, Decimal  # noqa: F401
+from decimal import ROUND_CEILING, ROUND_FLOOR, Decimal
 from pathlib import Path
 
 BELOW_STANDARD_RATE = {"clonal": Decimal("12.00"), "seedling": Decimal("10.00")}
@@ -31,8 +31,12 @@ class RateChart:
 
     def rate_for(self, flc: Decimal, moisture: Decimal) -> tuple[Decimal, bool]:
         """Return (rate per kg, is_below_standard) using PAYMENT-RULES.md section 3."""
-        # TODO
-        raise NotImplementedError("rate_for")
+        if flc < self.flcs[0] or moisture > self.moistures[-1]:
+            return BELOW_STANDARD_RATE[self.leaf], True
+        row = min(flc.to_integral_value(rounding=ROUND_FLOOR), self.flcs[-1])
+        step = Decimal("0.5")
+        column = max(self.moistures[0], (moisture / step).to_integral_value(rounding=ROUND_CEILING) * step)
+        return self.cells[(row, column)], False
 
 
 def load_charts(data_dir: Path) -> dict[str, RateChart]:

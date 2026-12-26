@@ -81,7 +81,7 @@ def load_collections(path: Path) -> list[Collection]:
             centre_id=r["centre_id"],
             grower_code=r["grower_code"],
             leaf=r["leaf"],
-            kg=float(r["kg"]),
+            kg=Decimal(r["kg"]),
             flc=Decimal(r["flc"]),
             moisture=Decimal(r["moisture"]),
         )
